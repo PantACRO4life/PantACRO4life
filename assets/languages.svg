@@ -44,7 +44,7 @@
       <rect x="28" y="169" width="12" height="12" rx="2" fill="#f1e05a"/>
       <text x="50" y="180" font-size="17" fill="#f2f4f7" class="h">JavaScript</text>
       <text x="389" y="180" font-size="17" fill="#f2f4f7" class="h" text-anchor="end">8.9%</text>
-      <text x="50" y="200" font-size="13" fill="#8d949e">+236,750 net lines</text>
+      <text x="50" y="200" font-size="13" fill="#8d949e">+236,763 net lines</text>
     </g>
   <g class="fade" style="animation-delay:0.96s">
       <rect x="439" y="169" width="12" height="12" rx="2" fill="#f34b7d"/>
